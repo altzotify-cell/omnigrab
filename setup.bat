@@ -35,7 +35,19 @@ if errorlevel 1 (
 )
 
 echo.
-echo [3/3] All set. From now on just double-click startui.bat to open OmniGrab.
+echo [3/3] Desktop shortcut...
+set "LNK="
+for /f "usebackq delims=" %%d in (`powershell -nop -c "[Environment]::GetFolderPath('Desktop')"`) do set "LNK=%%d\OmniGrab.lnk"
+if exist "%LNK%" (
+  call "%~dp0create-shortcut.bat" silent
+  echo Desktop shortcut refreshed.
+) else (
+  choice /c YN /n /m "Add an OmniGrab icon to your Desktop? [Y/N] "
+  if not errorlevel 2 call "%~dp0create-shortcut.bat" silent
+)
+
+echo.
+echo All set. Open OmniGrab from the Desktop icon, or double-click startui.bat.
 pause
 exit /b
 
