@@ -1,6 +1,7 @@
 <div align="center">
 
 # OmniGrab Studio
+[![License: MIT](https://img.shields.io/github/license/altzotify-cell/omnigrab)](LICENSE)
 
 **A friendly local web UI for downloading video, audio and images from almost any site.**
 Paste links, pick what you want, hit Download. Powered by [yt-dlp](https://github.com/yt-dlp/yt-dlp), [gallery-dl](https://github.com/mikf/gallery-dl) and [ffmpeg](https://ffmpeg.org/).
