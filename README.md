@@ -56,10 +56,12 @@ Everything runs **locally on your machine**. No accounts, no cloud, no tracking.
 ## Quick start (Windows)
 
 1. **Download** this repo (green **Code** button, then **Download ZIP**) and extract it.
-2. Double-click **`setup.bat`**. It installs Python, yt-dlp, gallery-dl and ffmpeg for you using `winget` (run it again now and then to update).
+2. Double-click **`setup.bat`**. It installs Python, yt-dlp, gallery-dl and ffmpeg for you using `winget`, and offers to add a Desktop icon (run it again now and then to update).
 3. Double-click **`startui.bat`**. OmniGrab opens in your browser at <http://localhost:8765>.
 
 Close the terminal window to stop it.
+
+**Optional:** double-click **`create-shortcut.bat`** once to put an OmniGrab icon on your Desktop, so you never need to open the folder again.
 
 ## Quick start (macOS / Linux)
 
@@ -94,6 +96,8 @@ Example: `PORT=9000 OMNI_DIR=/data/grabs python3 server.py`
 ├── server.py      # tiny local backend (Python standard library only)
 ├── setup.bat      # Windows installer / updater
 ├── startui.bat    # Windows launcher
+├── create-shortcut.bat  # adds a Desktop shortcut with the icon
+├── omnigrab.ico   # app icon
 └── docs/          # demo video and screenshots
 ```
 
